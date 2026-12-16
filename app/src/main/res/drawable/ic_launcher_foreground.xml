@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El sol sobre los lomillos (Documentacion/Logo/icono-adaptable-dibujo.svg), dentro de la zona segura de 66 dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="54" android:translateY="54" android:scaleX="0.66" android:scaleY="0.66">
+        <group android:translateX="-54" android:translateY="-60.5">
+            <path android:fillColor="#FFFFFF" android:pathData="M30,62 A24,24 0 0,1 78,62 Z" />
+            <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+                android:pathData="M54,32 L54,23 M33,41 L27,35 M75,41 L81,35 M25,54 L17,52 M83,54 L91,52" />
+            <path android:strokeColor="#8FD19E" android:strokeWidth="6" android:strokeLineCap="round"
+                android:pathData="M12,72 Q54,63 96,72 M17,84 Q54,75 91,84 M24,96 Q54,87 84,96" />
+        </group>
+    </group>
+</vector>

@@ -14,5 +14,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PagoPeones"
+rootProject.name = "PlanillaDeCampo"
+include(":core")
 include(":app")
