@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ícono monocromo para los íconos temáticos de Android 13 o superior (el sistema le pone el color). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="432" height="432">
+  <g transform="translate(54 54) scale(0.66) translate(-54 -60.5)">
+  <path d="M30 62 A24 24 0 0 1 78 62 Z" fill="#000000"/>
+  <path d="M54 32 L54 23 M33 41 L27 35 M75 41 L81 35 M25 54 L17 52 M83 54 L91 52" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 72 Q54 63 96 72 M17 84 Q54 75 91 84 M24 96 Q54 87 84 96" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

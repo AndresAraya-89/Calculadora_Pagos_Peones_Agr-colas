@@ -1,0 +1,4344 @@
+{
+ "periodo": "Mes de diciembre 2026 (01/12/2026 al 31/12/2026)",
+ "desde": "2026-12-01",
+ "hasta": "2026-12-31",
+ "general": {
+  "jornadas": 134,
+  "diasConTrabajo": 26,
+  "horas": 1101,
+  "horasExtra": 39,
+  "total": 1437000,
+  "pagado": 1159000,
+  "pendiente": 278000,
+  "porTrab": [
+   {
+    "nombre": "Carlos Rodríguez Solís",
+    "dias": 20,
+    "horas": 162,
+    "extra": 4,
+    "total": 209000,
+    "pagado": 169000,
+    "pendiente": 40000
+   },
+   {
+    "nombre": "Fabián Solano Rojas",
+    "dias": 22,
+    "horas": 180,
+    "extra": 6,
+    "total": 236000,
+    "pagado": 216000,
+    "pendiente": 20000
+   },
+   {
+    "nombre": "Juan Pérez Mora",
+    "dias": 24,
+    "horas": 197,
+    "extra": 7,
+    "total": 257000,
+    "pagado": 178000,
+    "pendiente": 79000
+   },
+   {
+    "nombre": "Kevin Chaves Vega",
+    "dias": 22,
+    "horas": 179,
+    "extra": 5,
+    "total": 233000,
+    "pagado": 174000,
+    "pendiente": 59000
+   },
+   {
+    "nombre": "Luis Vargas Quesada",
+    "dias": 23,
+    "horas": 194,
+    "extra": 10,
+    "total": 252000,
+    "pagado": 212000,
+    "pendiente": 40000
+   },
+   {
+    "nombre": "Marvin Jiménez Rojas",
+    "dias": 23,
+    "horas": 189,
+    "extra": 7,
+    "total": 250000,
+    "pagado": 210000,
+    "pendiente": 40000
+   }
+  ],
+  "porCult": [
+   {
+    "nombre": "Ñame",
+    "horas": 649,
+    "total": 869200,
+    "pct": "60.5 %",
+    "lotes": [
+     {
+      "nombre": "Ñame 1",
+      "horas": 433,
+      "total": 589200,
+      "pct": "41 %"
+     },
+     {
+      "nombre": "Ñame 2",
+      "horas": 216,
+      "total": 280000,
+      "pct": "19.5 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Tiquisque",
+    "horas": 208,
+    "total": 270000,
+    "pct": "18.8 %",
+    "lotes": [
+     {
+      "nombre": "Tiquisque 1",
+      "horas": 208,
+      "total": 270000,
+      "pct": "18.8 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Camote",
+    "horas": 172,
+    "total": 209800,
+    "pct": "14.6 %",
+    "lotes": [
+     {
+      "nombre": "Camote 1",
+      "horas": 172,
+      "total": 209800,
+      "pct": "14.6 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Ayote",
+    "horas": 72,
+    "total": 88000,
+    "pct": "6.1 %",
+    "lotes": [
+     {
+      "nombre": "Ayote 1",
+      "horas": 72,
+      "total": 88000,
+      "pct": "6.1 %"
+     }
+    ]
+   }
+  ],
+  "porGrupo": [
+   {
+    "nombre": "Preparación de terreno",
+    "horas": 32,
+    "total": 40000,
+    "pct": "2.8 %",
+    "acts": [
+     {
+      "nombre": "Alistar terreno",
+      "horas": 32,
+      "total": 40000,
+      "pct": "2.8 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Siembra",
+    "horas": 56,
+    "total": 70000,
+    "pct": "4.9 %",
+    "acts": [
+     {
+      "nombre": "Sembrar semilla",
+      "horas": 42,
+      "total": 52500,
+      "pct": "3.7 %"
+     },
+     {
+      "nombre": "Enterrar semilla",
+      "horas": 14,
+      "total": 17500,
+      "pct": "1.2 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Control de maleza",
+    "horas": 264,
+    "total": 340000,
+    "pct": "23.7 %",
+    "acts": [
+     {
+      "nombre": "Limpiar con guadaña",
+      "horas": 120,
+      "total": 150000,
+      "pct": "10.4 %"
+     },
+     {
+      "nombre": "Limpiar con machete",
+      "horas": 104,
+      "total": 130000,
+      "pct": "9 %"
+     },
+     {
+      "nombre": "Sellar",
+      "horas": 40,
+      "total": 60000,
+      "pct": "4.2 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Manejo del cultivo",
+    "horas": 292,
+    "total": 369800,
+    "pct": "25.7 %",
+    "acts": [
+     {
+      "nombre": "Aplicar insecticida",
+      "horas": 52,
+      "total": 63200,
+      "pct": "4.4 %"
+     },
+     {
+      "nombre": "Aporcar",
+      "horas": 40,
+      "total": 60000,
+      "pct": "4.2 %"
+     },
+     {
+      "nombre": "Juntar varillas",
+      "horas": 48,
+      "total": 60000,
+      "pct": "4.2 %"
+     },
+     {
+      "nombre": "Abonar",
+      "horas": 46,
+      "total": 56600,
+      "pct": "3.9 %"
+     },
+     {
+      "nombre": "Aplicar foliar",
+      "horas": 44,
+      "total": 55000,
+      "pct": "3.8 %"
+     },
+     {
+      "nombre": "Aplicar fungicida",
+      "horas": 32,
+      "total": 40000,
+      "pct": "2.8 %"
+     },
+     {
+      "nombre": "Regar",
+      "horas": 30,
+      "total": 35000,
+      "pct": "2.4 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Cosecha",
+    "horas": 433,
+    "total": 583198,
+    "pct": "40.6 %",
+    "acts": [
+     {
+      "nombre": "Cosechar",
+      "horas": 212,
+      "total": 303998,
+      "pct": "21.2 %"
+     },
+     {
+      "nombre": "Cargar y acomodar sacos",
+      "horas": 80,
+      "total": 102536,
+      "pct": "7.1 %"
+     },
+     {
+      "nombre": "Seleccionar producto",
+      "horas": 57,
+      "total": 73000,
+      "pct": "5.1 %"
+     },
+     {
+      "nombre": "Cortar ayote",
+      "horas": 48,
+      "total": 58664,
+      "pct": "4.1 %"
+     },
+     {
+      "nombre": "Pesar",
+      "horas": 36,
+      "total": 45000,
+      "pct": "3.1 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Transporte",
+    "horas": 12,
+    "total": 18000,
+    "pct": "1.3 %",
+    "acts": [
+     {
+      "nombre": "Jalar semilla o producto",
+      "horas": 12,
+      "total": 18000,
+      "pct": "1.3 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Supervisión",
+    "horas": 12,
+    "total": 16002,
+    "pct": "1.1 %",
+    "acts": [
+     {
+      "nombre": "Supervisar trabajo",
+      "horas": 12,
+      "total": 16002,
+      "pct": "1.1 %"
+     }
+    ]
+   }
+  ],
+  "detalle": [
+   {
+    "fecha": "01/12/2026",
+    "dia": "Martes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 3"
+   },
+   {
+    "fecha": "01/12/2026",
+    "dia": "Martes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 4"
+   },
+   {
+    "fecha": "01/12/2026",
+    "dia": "Martes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 6"
+   },
+   {
+    "fecha": "01/12/2026",
+    "dia": "Martes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 7"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 3"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sellar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 4"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 5"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 6"
+   },
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 7"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sellar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 3"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 4"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 5"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 6"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sellar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 7"
+   },
+   {
+    "fecha": "04/12/2026",
+    "dia": "Viernes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 3"
+   },
+   {
+    "fecha": "04/12/2026",
+    "dia": "Viernes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 4"
+   },
+   {
+    "fecha": "04/12/2026",
+    "dia": "Viernes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 5"
+   },
+   {
+    "fecha": "04/12/2026",
+    "dia": "Viernes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sellar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 6"
+   },
+   {
+    "fecha": "04/12/2026",
+    "dia": "Viernes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 7"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 3"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 4"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sellar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 5"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 6"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 7"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 9"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 10"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 9"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 10"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 10"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 9"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 9"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 10"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 9"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 10"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 11"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 12"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 13"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 15"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 18"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 19"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 15"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 18"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 19"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 15"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 18"
+   },
+   {
+    "fecha": "17/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "17/12/2026",
+    "dia": "Jueves",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "17/12/2026",
+    "dia": "Jueves",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "17/12/2026",
+    "dia": "Jueves",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 19"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 15"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 18"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 19"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 15"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 16"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 17"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 18"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 19"
+   },
+   {
+    "fecha": "20/12/2026",
+    "dia": "Domingo",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "21/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "21/12/2026",
+    "dia": "Lunes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 22"
+   },
+   {
+    "fecha": "21/12/2026",
+    "dia": "Lunes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 23"
+   },
+   {
+    "fecha": "21/12/2026",
+    "dia": "Lunes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pagada · N.º 20"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 21"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 22"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 23"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "23/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "23/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 21"
+   },
+   {
+    "fecha": "23/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pagada · N.º 23"
+   },
+   {
+    "fecha": "23/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 21"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pagada · N.º 22"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 23"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: alistar terreno (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "29/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: alistar terreno (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "29/12/2026",
+    "dia": "Martes",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "29/12/2026",
+    "dia": "Martes",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "29/12/2026",
+    "dia": "Martes",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: alistar terreno (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Carlos Rodríguez Solís",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Luis Vargas Quesada",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: alistar terreno (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Marvin Jiménez Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Fabián Solano Rojas",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Kevin Chaves Vega",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   }
+  ],
+  "tarifas": "N.º 1"
+ },
+ "juan": {
+  "jornadas": 24,
+  "diasConTrabajo": 24,
+  "horas": 197,
+  "horasExtra": 7,
+  "total": 257000,
+  "pagado": 178000,
+  "pendiente": 79000,
+  "porTrab": [
+   {
+    "nombre": "Juan Pérez Mora",
+    "dias": 24,
+    "horas": 197,
+    "extra": 7,
+    "total": 257000,
+    "pagado": 178000,
+    "pendiente": 79000
+   }
+  ],
+  "porCult": [
+   {
+    "nombre": "Ñame",
+    "horas": 105,
+    "total": 141600,
+    "pct": "55.1 %",
+    "lotes": [
+     {
+      "nombre": "Ñame 1",
+      "horas": 81,
+      "total": 111600,
+      "pct": "43.4 %"
+     },
+     {
+      "nombre": "Ñame 2",
+      "horas": 24,
+      "total": 30000,
+      "pct": "11.7 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Tiquisque",
+    "horas": 40,
+    "total": 52000,
+    "pct": "20.2 %",
+    "lotes": [
+     {
+      "nombre": "Tiquisque 1",
+      "horas": 40,
+      "total": 52000,
+      "pct": "20.2 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Camote",
+    "horas": 34,
+    "total": 41400,
+    "pct": "16.1 %",
+    "lotes": [
+     {
+      "nombre": "Camote 1",
+      "horas": 34,
+      "total": 41400,
+      "pct": "16.1 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Ayote",
+    "horas": 18,
+    "total": 22000,
+    "pct": "8.6 %",
+    "lotes": [
+     {
+      "nombre": "Ayote 1",
+      "horas": 18,
+      "total": 22000,
+      "pct": "8.6 %"
+     }
+    ]
+   }
+  ],
+  "porGrupo": [
+   {
+    "nombre": "Preparación de terreno",
+    "horas": 8,
+    "total": 10000,
+    "pct": "3.9 %",
+    "acts": [
+     {
+      "nombre": "Alistar terreno",
+      "horas": 8,
+      "total": 10000,
+      "pct": "3.9 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Siembra",
+    "horas": 8,
+    "total": 10000,
+    "pct": "3.9 %",
+    "acts": [
+     {
+      "nombre": "Sembrar semilla",
+      "horas": 6,
+      "total": 7500,
+      "pct": "2.9 %"
+     },
+     {
+      "nombre": "Enterrar semilla",
+      "horas": 2,
+      "total": 2500,
+      "pct": "1 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Control de maleza",
+    "horas": 32,
+    "total": 40000,
+    "pct": "15.6 %",
+    "acts": [
+     {
+      "nombre": "Limpiar con guadaña",
+      "horas": 16,
+      "total": 20000,
+      "pct": "7.8 %"
+     },
+     {
+      "nombre": "Limpiar con machete",
+      "horas": 16,
+      "total": 20000,
+      "pct": "7.8 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Manejo del cultivo",
+    "horas": 58,
+    "total": 73400,
+    "pct": "28.6 %",
+    "acts": [
+     {
+      "nombre": "Aplicar insecticida",
+      "horas": 12,
+      "total": 14600,
+      "pct": "5.7 %"
+     },
+     {
+      "nombre": "Aporcar",
+      "horas": 8,
+      "total": 12000,
+      "pct": "4.7 %"
+     },
+     {
+      "nombre": "Aplicar foliar",
+      "horas": 8,
+      "total": 10000,
+      "pct": "3.9 %"
+     },
+     {
+      "nombre": "Aplicar fungicida",
+      "horas": 8,
+      "total": 10000,
+      "pct": "3.9 %"
+     },
+     {
+      "nombre": "Juntar varillas",
+      "horas": 8,
+      "total": 10000,
+      "pct": "3.9 %"
+     },
+     {
+      "nombre": "Abonar",
+      "horas": 8,
+      "total": 9800,
+      "pct": "3.8 %"
+     },
+     {
+      "nombre": "Regar",
+      "horas": 6,
+      "total": 7000,
+      "pct": "2.7 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Cosecha",
+    "horas": 88,
+    "total": 119100,
+    "pct": "46.3 %",
+    "acts": [
+     {
+      "nombre": "Cosechar",
+      "horas": 38,
+      "total": 56000,
+      "pct": "21.8 %"
+     },
+     {
+      "nombre": "Cargar y acomodar sacos",
+      "horas": 19,
+      "total": 24434,
+      "pct": "9.5 %"
+     },
+     {
+      "nombre": "Cortar ayote",
+      "horas": 12,
+      "total": 14666,
+      "pct": "5.7 %"
+     },
+     {
+      "nombre": "Seleccionar producto",
+      "horas": 11,
+      "total": 14000,
+      "pct": "5.4 %"
+     },
+     {
+      "nombre": "Pesar",
+      "horas": 8,
+      "total": 10000,
+      "pct": "3.9 %"
+     }
+    ]
+   },
+   {
+    "nombre": "Transporte",
+    "horas": 3,
+    "total": 4500,
+    "pct": "1.8 %",
+    "acts": [
+     {
+      "nombre": "Jalar semilla o producto",
+      "horas": 3,
+      "total": 4500,
+      "pct": "1.8 %"
+     }
+    ]
+   }
+  ],
+  "detalle": [
+   {
+    "fecha": "02/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "03/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "05/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 2"
+   },
+   {
+    "fecha": "07/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "08/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "09/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "10/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 9 h",
+    "horasExtra": 1,
+    "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "11/12/2026",
+    "dia": "Viernes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 10 h",
+    "horasExtra": 2,
+    "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "12/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 8"
+   },
+   {
+    "fecha": "14/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "15/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "16/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "17/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "18/12/2026",
+    "dia": "Viernes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: cosechar (8 h).",
+    "total": 12000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "19/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+    "total": 10000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "20/12/2026",
+    "dia": "Domingo",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 9 h",
+    "horasExtra": 1,
+    "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+    "total": 11000,
+    "estado": "Pagada · N.º 14"
+   },
+   {
+    "fecha": "21/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Dura · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aporcar (8 h).",
+    "total": 12000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "22/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "23/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 6 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: regar (6 h).",
+    "total": 7000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "26/12/2026",
+    "dia": "Sábado",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: limpiar con machete (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "28/12/2026",
+    "dia": "Lunes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 2: limpiar con guadaña (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "29/12/2026",
+    "dia": "Martes",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Tiquisque 1: alistar terreno (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "30/12/2026",
+    "dia": "Miércoles",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   },
+   {
+    "fecha": "31/12/2026",
+    "dia": "Jueves",
+    "nombre": "Juan Pérez Mora",
+    "tipo": "Normal · 8 h",
+    "horasExtra": 0,
+    "desc": "Ñame 1: juntar varillas (8 h).",
+    "total": 10000,
+    "estado": "Pendiente"
+   }
+  ],
+  "tarifas": "N.º 1"
+ },
+ "jornadas": [
+  {
+   "id": 101,
+   "fecha": "01/12/2026",
+   "dia": "Martes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 3
+  },
+  {
+   "id": 102,
+   "fecha": "01/12/2026",
+   "dia": "Martes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 4
+  },
+  {
+   "id": 103,
+   "fecha": "01/12/2026",
+   "dia": "Martes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 6
+  },
+  {
+   "id": 104,
+   "fecha": "01/12/2026",
+   "dia": "Martes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 7
+  },
+  {
+   "id": 105,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 2
+  },
+  {
+   "id": 106,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 3
+  },
+  {
+   "id": 107,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sellar (8 h).",
+   "total": 12000,
+   "comp": 4
+  },
+  {
+   "id": 108,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 5
+  },
+  {
+   "id": 109,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 6
+  },
+  {
+   "id": 110,
+   "fecha": "02/12/2026",
+   "dia": "Miércoles",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 7
+  },
+  {
+   "id": 111,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 2
+  },
+  {
+   "id": 112,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sellar (8 h).",
+   "total": 12000,
+   "comp": 3
+  },
+  {
+   "id": 113,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 4
+  },
+  {
+   "id": 114,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 5
+  },
+  {
+   "id": 115,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 6
+  },
+  {
+   "id": 116,
+   "fecha": "03/12/2026",
+   "dia": "Jueves",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sellar (8 h).",
+   "total": 12000,
+   "comp": 7
+  },
+  {
+   "id": 117,
+   "fecha": "04/12/2026",
+   "dia": "Viernes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 3
+  },
+  {
+   "id": 118,
+   "fecha": "04/12/2026",
+   "dia": "Viernes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 4
+  },
+  {
+   "id": 119,
+   "fecha": "04/12/2026",
+   "dia": "Viernes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 5
+  },
+  {
+   "id": 120,
+   "fecha": "04/12/2026",
+   "dia": "Viernes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sellar (8 h).",
+   "total": 12000,
+   "comp": 6
+  },
+  {
+   "id": 121,
+   "fecha": "04/12/2026",
+   "dia": "Viernes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 7
+  },
+  {
+   "id": 122,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 2
+  },
+  {
+   "id": 123,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 3
+  },
+  {
+   "id": 124,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: abonar (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 4
+  },
+  {
+   "id": 125,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sellar (8 h).",
+   "total": 12000,
+   "comp": 5
+  },
+  {
+   "id": 126,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: sembrar semilla (6 h) y enterrar semilla (2 h).",
+   "total": 10000,
+   "comp": 6
+  },
+  {
+   "id": 127,
+   "fecha": "05/12/2026",
+   "dia": "Sábado",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 7
+  },
+  {
+   "id": 128,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 8
+  },
+  {
+   "id": 129,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 9
+  },
+  {
+   "id": 130,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 10
+  },
+  {
+   "id": 131,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 11
+  },
+  {
+   "id": 132,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 12
+  },
+  {
+   "id": 133,
+   "fecha": "07/12/2026",
+   "dia": "Lunes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 13
+  },
+  {
+   "id": 134,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 8
+  },
+  {
+   "id": 135,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 9
+  },
+  {
+   "id": 136,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 10
+  },
+  {
+   "id": 137,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 11
+  },
+  {
+   "id": 138,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 12
+  },
+  {
+   "id": 139,
+   "fecha": "08/12/2026",
+   "dia": "Martes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 13
+  },
+  {
+   "id": 140,
+   "fecha": "09/12/2026",
+   "dia": "Miércoles",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 8
+  },
+  {
+   "id": 141,
+   "fecha": "09/12/2026",
+   "dia": "Miércoles",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 10
+  },
+  {
+   "id": 142,
+   "fecha": "09/12/2026",
+   "dia": "Miércoles",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 11
+  },
+  {
+   "id": 143,
+   "fecha": "09/12/2026",
+   "dia": "Miércoles",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 12
+  },
+  {
+   "id": 144,
+   "fecha": "09/12/2026",
+   "dia": "Miércoles",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 13
+  },
+  {
+   "id": 145,
+   "fecha": "10/12/2026",
+   "dia": "Jueves",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 8
+  },
+  {
+   "id": 146,
+   "fecha": "10/12/2026",
+   "dia": "Jueves",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 9
+  },
+  {
+   "id": 147,
+   "fecha": "10/12/2026",
+   "dia": "Jueves",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 11
+  },
+  {
+   "id": 148,
+   "fecha": "10/12/2026",
+   "dia": "Jueves",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 12
+  },
+  {
+   "id": 149,
+   "fecha": "10/12/2026",
+   "dia": "Jueves",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 13
+  },
+  {
+   "id": 150,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 8
+  },
+  {
+   "id": 151,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 9
+  },
+  {
+   "id": 152,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 10
+  },
+  {
+   "id": 153,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 11
+  },
+  {
+   "id": 154,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 12
+  },
+  {
+   "id": 155,
+   "fecha": "11/12/2026",
+   "dia": "Viernes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 13
+  },
+  {
+   "id": 156,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 8
+  },
+  {
+   "id": 157,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 9
+  },
+  {
+   "id": 158,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: cosechar (6 h) y seleccionar producto (3 h).",
+   "total": 12000,
+   "comp": 10
+  },
+  {
+   "id": 159,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 10,
+   "extra": 2,
+   "desc": "Camote 1: abonar (2 h) y aplicar insecticida (4 h). Ñame 1: cargar y acomodar sacos (4 h).",
+   "total": 12000,
+   "comp": 11
+  },
+  {
+   "id": 160,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 12
+  },
+  {
+   "id": 161,
+   "fecha": "12/12/2026",
+   "dia": "Sábado",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": 13
+  },
+  {
+   "id": 162,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 14
+  },
+  {
+   "id": 163,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 15
+  },
+  {
+   "id": 164,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 165,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+   "total": 12000,
+   "comp": 17
+  },
+  {
+   "id": 166,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 18
+  },
+  {
+   "id": 167,
+   "fecha": "14/12/2026",
+   "dia": "Lunes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 19
+  },
+  {
+   "id": 168,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 14
+  },
+  {
+   "id": 169,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 15
+  },
+  {
+   "id": 170,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 171,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 17
+  },
+  {
+   "id": 172,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 18
+  },
+  {
+   "id": 173,
+   "fecha": "15/12/2026",
+   "dia": "Martes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 19
+  },
+  {
+   "id": 174,
+   "fecha": "16/12/2026",
+   "dia": "Miércoles",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 14
+  },
+  {
+   "id": 175,
+   "fecha": "16/12/2026",
+   "dia": "Miércoles",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+   "total": 12000,
+   "comp": 15
+  },
+  {
+   "id": 176,
+   "fecha": "16/12/2026",
+   "dia": "Miércoles",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 177,
+   "fecha": "16/12/2026",
+   "dia": "Miércoles",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 17
+  },
+  {
+   "id": 178,
+   "fecha": "16/12/2026",
+   "dia": "Miércoles",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 18
+  },
+  {
+   "id": 179,
+   "fecha": "17/12/2026",
+   "dia": "Jueves",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+   "total": 12000,
+   "comp": 14
+  },
+  {
+   "id": 180,
+   "fecha": "17/12/2026",
+   "dia": "Jueves",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 181,
+   "fecha": "17/12/2026",
+   "dia": "Jueves",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 17
+  },
+  {
+   "id": 182,
+   "fecha": "17/12/2026",
+   "dia": "Jueves",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 19
+  },
+  {
+   "id": 183,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 14
+  },
+  {
+   "id": 184,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 15
+  },
+  {
+   "id": 185,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 186,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cargar y acomodar sacos (5 h) y jalar semilla o producto (3 h).",
+   "total": 12000,
+   "comp": 17
+  },
+  {
+   "id": 187,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 18
+  },
+  {
+   "id": 188,
+   "fecha": "18/12/2026",
+   "dia": "Viernes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 19
+  },
+  {
+   "id": 189,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 14
+  },
+  {
+   "id": 190,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 15
+  },
+  {
+   "id": 191,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ñame 1: supervisar trabajo (2 h) y cosechar (7 h).",
+   "total": 12000,
+   "comp": 16
+  },
+  {
+   "id": 192,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: cosechar (8 h).",
+   "total": 12000,
+   "comp": 17
+  },
+  {
+   "id": 193,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: seleccionar producto (4 h) y pesar (4 h).",
+   "total": 10000,
+   "comp": 18
+  },
+  {
+   "id": 194,
+   "fecha": "19/12/2026",
+   "dia": "Sábado",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 19
+  },
+  {
+   "id": 195,
+   "fecha": "20/12/2026",
+   "dia": "Domingo",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 9,
+   "extra": 1,
+   "desc": "Ayote 1: cortar ayote (6 h) y cargar y acomodar sacos (3 h).",
+   "total": 11000,
+   "comp": 14
+  },
+  {
+   "id": 196,
+   "fecha": "21/12/2026",
+   "dia": "Lunes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aporcar (8 h).",
+   "total": 12000,
+   "comp": null
+  },
+  {
+   "id": 197,
+   "fecha": "21/12/2026",
+   "dia": "Lunes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 22
+  },
+  {
+   "id": 198,
+   "fecha": "21/12/2026",
+   "dia": "Lunes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aporcar (8 h).",
+   "total": 12000,
+   "comp": 23
+  },
+  {
+   "id": 199,
+   "fecha": "21/12/2026",
+   "dia": "Lunes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 200,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 201,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 6,
+   "extra": 0,
+   "desc": "Camote 1: regar (6 h).",
+   "total": 7000,
+   "comp": 20
+  },
+  {
+   "id": 202,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 21
+  },
+  {
+   "id": 203,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aporcar (8 h).",
+   "total": 12000,
+   "comp": 22
+  },
+  {
+   "id": 204,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 23
+  },
+  {
+   "id": 205,
+   "fecha": "22/12/2026",
+   "dia": "Martes",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 6,
+   "extra": 0,
+   "desc": "Camote 1: regar (6 h).",
+   "total": 7000,
+   "comp": null
+  },
+  {
+   "id": 206,
+   "fecha": "23/12/2026",
+   "dia": "Miércoles",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 6,
+   "extra": 0,
+   "desc": "Camote 1: regar (6 h).",
+   "total": 7000,
+   "comp": null
+  },
+  {
+   "id": 207,
+   "fecha": "23/12/2026",
+   "dia": "Miércoles",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aporcar (8 h).",
+   "total": 12000,
+   "comp": 21
+  },
+  {
+   "id": 208,
+   "fecha": "23/12/2026",
+   "dia": "Miércoles",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 6,
+   "extra": 0,
+   "desc": "Camote 1: regar (6 h).",
+   "total": 7000,
+   "comp": 23
+  },
+  {
+   "id": 209,
+   "fecha": "23/12/2026",
+   "dia": "Miércoles",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 210,
+   "fecha": "26/12/2026",
+   "dia": "Sábado",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 211,
+   "fecha": "26/12/2026",
+   "dia": "Sábado",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aplicar fungicida (4 h) y aplicar foliar (4 h).",
+   "total": 10000,
+   "comp": 21
+  },
+  {
+   "id": 212,
+   "fecha": "26/12/2026",
+   "dia": "Sábado",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 6,
+   "extra": 0,
+   "desc": "Camote 1: regar (6 h).",
+   "total": 7000,
+   "comp": 22
+  },
+  {
+   "id": 213,
+   "fecha": "26/12/2026",
+   "dia": "Sábado",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: limpiar con machete (8 h).",
+   "total": 10000,
+   "comp": 23
+  },
+  {
+   "id": 214,
+   "fecha": "26/12/2026",
+   "dia": "Sábado",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "dura",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: aporcar (8 h).",
+   "total": 12000,
+   "comp": null
+  },
+  {
+   "id": 215,
+   "fecha": "28/12/2026",
+   "dia": "Lunes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 216,
+   "fecha": "28/12/2026",
+   "dia": "Lunes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: alistar terreno (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 217,
+   "fecha": "28/12/2026",
+   "dia": "Lunes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 218,
+   "fecha": "28/12/2026",
+   "dia": "Lunes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 219,
+   "fecha": "28/12/2026",
+   "dia": "Lunes",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 220,
+   "fecha": "29/12/2026",
+   "dia": "Martes",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: alistar terreno (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 221,
+   "fecha": "29/12/2026",
+   "dia": "Martes",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 222,
+   "fecha": "29/12/2026",
+   "dia": "Martes",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 223,
+   "fecha": "29/12/2026",
+   "dia": "Martes",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 224,
+   "fecha": "30/12/2026",
+   "dia": "Miércoles",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 225,
+   "fecha": "30/12/2026",
+   "dia": "Miércoles",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 226,
+   "fecha": "30/12/2026",
+   "dia": "Miércoles",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 227,
+   "fecha": "30/12/2026",
+   "dia": "Miércoles",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: alistar terreno (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 228,
+   "fecha": "30/12/2026",
+   "dia": "Miércoles",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 229,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 1,
+   "nombre": "Juan Pérez Mora",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 230,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 2,
+   "nombre": "Carlos Rodríguez Solís",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 231,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 3,
+   "nombre": "Luis Vargas Quesada",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Tiquisque 1: alistar terreno (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 232,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 4,
+   "nombre": "Marvin Jiménez Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Camote 1: aplicar insecticida (4 h) y aplicar fungicida (4 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 233,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 6,
+   "nombre": "Fabián Solano Rojas",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 1: juntar varillas (8 h).",
+   "total": 10000,
+   "comp": null
+  },
+  {
+   "id": 234,
+   "fecha": "31/12/2026",
+   "dia": "Jueves",
+   "trab": 7,
+   "nombre": "Kevin Chaves Vega",
+   "tipo": "normal",
+   "horas": 8,
+   "extra": 0,
+   "desc": "Ñame 2: limpiar con guadaña (8 h).",
+   "total": 10000,
+   "comp": null
+  }
+ ],
+ "comprobantes": [
+  {
+   "n": 2,
+   "trab": 1,
+   "ids": [
+    105,
+    111,
+    122
+   ],
+   "desde": "02/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:12 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Juan Pérez Mora",
+   "total": 30000
+  },
+  {
+   "n": 3,
+   "trab": 2,
+   "ids": [
+    101,
+    106,
+    112,
+    117,
+    123
+   ],
+   "desde": "01/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:13 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Carlos Rodríguez Solís",
+   "total": 52000
+  },
+  {
+   "n": 4,
+   "trab": 3,
+   "ids": [
+    102,
+    107,
+    113,
+    118,
+    124
+   ],
+   "desde": "01/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:14 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Luis Vargas Quesada",
+   "total": 52000
+  },
+  {
+   "n": 5,
+   "trab": 4,
+   "ids": [
+    108,
+    114,
+    119,
+    125
+   ],
+   "desde": "02/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:15 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Marvin Jiménez Rojas",
+   "total": 42000
+  },
+  {
+   "n": 6,
+   "trab": 6,
+   "ids": [
+    103,
+    109,
+    115,
+    120,
+    126
+   ],
+   "desde": "01/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:16 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Fabián Solano Rojas",
+   "total": 52000
+  },
+  {
+   "n": 7,
+   "trab": 7,
+   "ids": [
+    104,
+    110,
+    116,
+    121,
+    127
+   ],
+   "desde": "01/12/2026",
+   "hasta": "05/12/2026",
+   "pagado": "05/12/2026",
+   "hora": "5:17 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Kevin Chaves Vega",
+   "total": 52000
+  },
+  {
+   "n": 8,
+   "trab": 1,
+   "ids": [
+    128,
+    134,
+    140,
+    145,
+    150,
+    156
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:18 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Juan Pérez Mora",
+   "total": 70000
+  },
+  {
+   "n": 9,
+   "trab": 2,
+   "ids": [
+    129,
+    135,
+    146,
+    151,
+    157
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:19 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Carlos Rodríguez Solís",
+   "total": 56000
+  },
+  {
+   "n": 10,
+   "trab": 3,
+   "ids": [
+    130,
+    136,
+    141,
+    152,
+    158
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:20 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Luis Vargas Quesada",
+   "total": 56000
+  },
+  {
+   "n": 11,
+   "trab": 4,
+   "ids": [
+    131,
+    137,
+    142,
+    147,
+    153,
+    159
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:21 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Marvin Jiménez Rojas",
+   "total": 70000
+  },
+  {
+   "n": 12,
+   "trab": 6,
+   "ids": [
+    132,
+    138,
+    143,
+    148,
+    154,
+    160
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:22 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Fabián Solano Rojas",
+   "total": 70000
+  },
+  {
+   "n": 13,
+   "trab": 7,
+   "ids": [
+    133,
+    139,
+    144,
+    149,
+    155,
+    161
+   ],
+   "desde": "07/12/2026",
+   "hasta": "12/12/2026",
+   "pagado": "12/12/2026",
+   "hora": "5:23 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Kevin Chaves Vega",
+   "total": 68000
+  },
+  {
+   "n": 14,
+   "trab": 1,
+   "ids": [
+    162,
+    168,
+    174,
+    179,
+    183,
+    189,
+    195
+   ],
+   "desde": "14/12/2026",
+   "hasta": "20/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:24 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Juan Pérez Mora",
+   "total": 78000
+  },
+  {
+   "n": 15,
+   "trab": 2,
+   "ids": [
+    163,
+    169,
+    175,
+    184,
+    190
+   ],
+   "desde": "14/12/2026",
+   "hasta": "19/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:25 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Carlos Rodríguez Solís",
+   "total": 54000
+  },
+  {
+   "n": 16,
+   "trab": 3,
+   "ids": [
+    164,
+    170,
+    176,
+    180,
+    185,
+    191
+   ],
+   "desde": "14/12/2026",
+   "hasta": "19/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:26 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Luis Vargas Quesada",
+   "total": 72000
+  },
+  {
+   "n": 17,
+   "trab": 4,
+   "ids": [
+    165,
+    171,
+    177,
+    181,
+    186,
+    192
+   ],
+   "desde": "14/12/2026",
+   "hasta": "19/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:27 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Marvin Jiménez Rojas",
+   "total": 69000
+  },
+  {
+   "n": 18,
+   "trab": 6,
+   "ids": [
+    166,
+    172,
+    178,
+    187,
+    193
+   ],
+   "desde": "14/12/2026",
+   "hasta": "19/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:28 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Fabián Solano Rojas",
+   "total": 55000
+  },
+  {
+   "n": 19,
+   "trab": 7,
+   "ids": [
+    167,
+    173,
+    182,
+    188,
+    194
+   ],
+   "desde": "14/12/2026",
+   "hasta": "19/12/2026",
+   "pagado": "19/12/2026",
+   "hora": "4:29 p. m.",
+   "por": 2,
+   "porNombre": "Iván Araya",
+   "porUsuario": "ivan",
+   "anulado": null,
+   "nombre": "Kevin Chaves Vega",
+   "total": 54000
+  },
+  {
+   "n": 20,
+   "trab": 2,
+   "ids": [
+    201
+   ],
+   "desde": "22/12/2026",
+   "hasta": "22/12/2026",
+   "pagado": "26/12/2026",
+   "hora": "5:30 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Carlos Rodríguez Solís",
+   "total": 7000
+  },
+  {
+   "n": 21,
+   "trab": 3,
+   "ids": [
+    202,
+    207,
+    211
+   ],
+   "desde": "22/12/2026",
+   "hasta": "26/12/2026",
+   "pagado": "26/12/2026",
+   "hora": "5:31 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Luis Vargas Quesada",
+   "total": 32000
+  },
+  {
+   "n": 22,
+   "trab": 4,
+   "ids": [
+    197,
+    203,
+    212
+   ],
+   "desde": "21/12/2026",
+   "hasta": "26/12/2026",
+   "pagado": "26/12/2026",
+   "hora": "5:32 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Marvin Jiménez Rojas",
+   "total": 29000
+  },
+  {
+   "n": 23,
+   "trab": 6,
+   "ids": [
+    198,
+    204,
+    208,
+    213
+   ],
+   "desde": "21/12/2026",
+   "hasta": "26/12/2026",
+   "pagado": "26/12/2026",
+   "hora": "5:33 p. m.",
+   "por": 1,
+   "porNombre": "Andrés Araya Agüero",
+   "porUsuario": "andres",
+   "anulado": null,
+   "nombre": "Fabián Solano Rojas",
+   "total": 39000
+  }
+ ]
+}

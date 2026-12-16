@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Planilla de Campo · logo «sol sobre los lomillos» (ERS RP-10). Ícono completo con fondo verde. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <rect width="108" height="108" rx="26" fill="#17633A"/>
+  <path d="M30 62 A24 24 0 0 1 78 62 Z" fill="#FFFFFF"/>
+  <path d="M54 32 L54 23 M33 41 L27 35 M75 41 L81 35 M25 54 L17 52 M83 54 L91 52" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 72 Q54 63 96 72 M17 84 Q54 75 91 84 M24 96 Q54 87 84 96" fill="none" stroke="#8FD19E" stroke-width="6" stroke-linecap="round"/>
+</svg>
